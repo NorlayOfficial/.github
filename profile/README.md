@@ -8,7 +8,7 @@ Norlay is an independent software brand by Yousef Elbanna.
 
 ### Norlay Assistant
 
-One desktop app for macOS and Windows. Version **27.1.0** is available and has been tested by the owner on both platforms.
+One desktop app for macOS and Windows. Version **27.1.2** is available and has been tested by the owner on both platforms.
 
 - [Product information](https://norlay.fit/norlay-assistant/)
 - [What's new](https://norlay.fit/whats-new)
