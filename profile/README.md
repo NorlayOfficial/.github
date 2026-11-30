@@ -26,5 +26,5 @@ Norlay Code was discontinued before public release and has no download or suppor
 ## Where to find us
 
 - [Website](https://norlay.fit/)
-- [Norlay Assistant releases](https://github.com/NorlayOfficial/norlay-releases)
+- [Norlay Assistant releases](https://github.com/NorlayOfficial/norlay-assistant-releases)
 - [Feedback](https://norlay.fit/feedback)
